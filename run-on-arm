@@ -1,0 +1,5 @@
+#!/bin/bash
+
+x86_64-linux-gnu-gcc -g juego.c ascension_magios.c utiles.o -o juego -std=c99 -Wall -Wconversion -Werror -lm \
+  && \
+qemu-x86_64 -L /usr/x86_64-linux-gnu ./juego

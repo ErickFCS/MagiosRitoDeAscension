@@ -1,0 +1,5 @@
+#!/bin/bash
+
+gcc -g juego.c ascension_magios.c utiles.o -o juego -std=c99 -Wall -Wconversion -Werror -lm \
+  && \
+./juego
